@@ -17,8 +17,7 @@ authors:
     given-names: "Sangeeta"
     affiliation: "Department of Computer Science and Engineering, National Institute of Technology Hamirpur"
 license: MIT
-repository-code: "https://github.com/OWNER/BarcodeConv"
-doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/bhanu4444/BarcodeConv"
 keywords:
   - DNA barcoding
   - self-supervised learning

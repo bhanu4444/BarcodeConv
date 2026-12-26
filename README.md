@@ -69,11 +69,10 @@ CITATION.cff                  how to cite this software
 LICENSE                       MIT (LICENSE.BarcodeBERT covers the inherited code)
 ```
 
-### Not yet in this repository
-
-`tests/smoke_test.py` and `scripts/kaggle/` are referenced by the notebook
-(sections 2.1 and 5.1) but are not committed here yet. The self-test cell and
-the two-GPU launcher will fail until they are added from the working tree.
+`tests/smoke_test.py` is the self-test the notebook runs in section 2.1; it
+asserts, among other things, that the MLM loss really does reach the pooling
+head through FiLM, and that it does not when FiLM is switched off.
+`scripts/kaggle/` holds the two-GPU launcher and the paired kNN/ZSC runner.
 
 The encoder, training loop and evaluation scripts live in a separate code tree,
 so the same commands run unchanged from a terminal, a SLURM script or
@@ -157,12 +156,12 @@ Carried in the code tree, and worth knowing if you compare against other papers:
 
 ## Citing
 
-See `CITATION.cff`. Cite the paper for the method and the archived software for
-the code:
+See `CITATION.cff`. Cite the paper for the method and this repository for the
+code. A Zenodo archive with a permanent DOI will be minted at the `v1.0.0` tag;
+until then cite the commit:
 
 ```
-BarcodeConv v1.0.0 (Version 1.0.0) [software]. Zenodo.
-https://doi.org/10.5281/zenodo.XXXXXXX
+BarcodeConv [software]. https://github.com/bhanu4444/BarcodeConv
 ```
 
 ## Licence
