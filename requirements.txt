@@ -1,0 +1,19 @@
+# Pinned to the versions used for the published results.
+# torch is intentionally not pinned here: install the build that matches your
+# CUDA version first (https://pytorch.org/get-started/locally/).
+# The published runs used torch 2.4.x with CUDA 12.1 on an NVIDIA A100.
+#
+# torchtext is deliberately absent: it no longer builds against current
+# PyTorch, and the code tree ships a drop-in replacement.
+# einops is required even for ConvNova-only runs, because baselines/io.py
+# imports the DNABERT-2 wrapper.
+
+transformers==4.44.2
+scikit-learn==1.5.1
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+tqdm==4.66.5
+umap-learn==0.5.6
+einops==0.8.0
+matplotlib==3.9.2

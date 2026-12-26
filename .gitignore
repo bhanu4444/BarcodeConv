@@ -1,0 +1,35 @@
+# Data — never committed; the notebook downloads or rebuilds it
+data/*.csv
+data/**/*.csv
+*.tsv
+BIOSCAN-meta.tsv
+
+# Checkpoints and embeddings — deposited separately, not in git
+*.pt
+*.pth
+*.pickle
+checkpoints/
+embeddings/
+model_checkpoints/
+
+# Results produced by a run
+results/
+figures/
+all_results.csv
+KNN_RESULTS.txt
+ZSC_RESULTS.txt
+run_manifest.json
+
+# Editor / Python noise
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+*.bak
+*.bak[0-9]
+
+# Secrets — belt and braces
+.env
+kaggle.json
+*.token

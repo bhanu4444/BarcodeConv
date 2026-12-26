@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the paper and the software."
+title: "BarcodeConv"
+version: 1.0.0
+abstract: >-
+  Trainable sequence pooling for convolutional DNA barcode representation
+  learning. A generalised-mean pooling head with a learnable per-channel
+  exponent is trained during masked-language-model pre-training by feeding the
+  pooled vector back into nucleotide prediction through FiLM conditioning, so
+  that the sequence embedding used for retrieval and clustering of unseen taxa
+  is shaped by the pre-training loss rather than chosen afterwards.
+authors:
+  - family-names: "Singh"
+    given-names: "Bhanu Pratap"
+    affiliation: "Department of Computer Science and Engineering, National Institute of Technology Hamirpur"
+  - family-names: "Sharma"
+    given-names: "Sangeeta"
+    affiliation: "Department of Computer Science and Engineering, National Institute of Technology Hamirpur"
+license: MIT
+repository-code: "https://github.com/OWNER/BarcodeConv"
+doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - DNA barcoding
+  - self-supervised learning
+  - representation learning
+  - convolutional neural networks
+  - zero-shot clustering
+  - insect biodiversity
+preferred-citation:
+  type: article
+  title: >-
+    BarcodeConv: Trainable Sequence Pooling for Convolutional DNA Barcode
+    Representation Learning on Unseen Taxa
+  authors:
+    - family-names: "Singh"
+      given-names: "Bhanu Pratap"
+    - family-names: "Sharma"
+      given-names: "Sangeeta"
+  year: 2026
